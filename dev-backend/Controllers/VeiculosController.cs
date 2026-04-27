@@ -1,9 +1,12 @@
 ﻿using dev_backend.Models;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
 namespace dev_backend.Controllers
 {
+    [Authorize]
+
     public class VeiculosController : Controller
     {
         private readonly AppDbContext _context;

@@ -16,3 +16,17 @@ html {
 body {
   margin-bottom: 60px;
 }
+
+.text-center {
+    align-items: center;
+}
+
+.cabecalho {
+    width: 100%;
+    justify-content: space-between;
+    padding: 30px 0px;
+}
+
+.space-buttons {
+    padding-top:20px;
+}
